@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blackboxes</title>
+</head>
+<style>
+    .broco {
+        width: 70px;
+        background: black;
+        height: 70px;
+        position: absolute;
+    }
+</style>
+<body id="bodi">
+    
+</body>
+<script>
+    const repeteco = setInterval(() => {
+        const bodi = document.getElementById('bodi');
+        let bloco = document.createElement("div");
+        var n1 = Math.floor(Math.random() * 1500);
+        var n2 = Math.floor(Math.random() * 1000); 
+        bloco.classList.add('broco');
+        bloco.style.left = `${n1}px`
+        bloco.style.top = `${n2}px`
+        bodi.appendChild(bloco);
+        const itens = document.querySelectorAll('broco');
+    }, 1000);
+</script>
+</html>
